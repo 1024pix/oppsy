@@ -1,3 +1,9 @@
+## [1.1.13](https://github.com/1024pix/oppsy/compare/v1.1.12...v1.1.13) (2026-12-14)
+
+### :arrow_up: Montée de version
+
+- [#41](https://github.com/1024pix/oppsy/pull/41) Update Node.js to v26.15.0 (root)
+
 ## [1.1.12](https://github.com/1024pix/oppsy/compare/v1.1.11...v1.1.12) (2026-12-09)
 
 ### :arrow_up: Montée de version
