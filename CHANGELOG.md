@@ -1,3 +1,9 @@
+## [1.1.15](https://github.com/1024pix/oppsy/compare/v1.1.14...v1.1.15) (2026-12-29)
+
+### :arrow_up: Montée de version
+
+- [#43](https://github.com/1024pix/oppsy/pull/43) Update dependency @hapi/hapi to v21.4.15 (root)
+
 ## [1.1.14](https://github.com/1024pix/oppsy/compare/v1.1.13...v1.1.14) (2026-12-24)
 
 ### :arrow_up: Montée de version
